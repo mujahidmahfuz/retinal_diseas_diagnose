@@ -1,0 +1,37 @@
+# Ignore everything, then allow only what belongs in the repository.
+# Patient data, images, features, heads and model weights never go in (data use agreement).
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+
+!/E0_setup/
+/E0_setup/*
+!/E0_setup/README.md
+!/E0_setup/*.py
+!/E0_setup/figures/
+!/E0_setup/results/
+/E0_setup/results/*
+!/E0_setup/results/cell_counts.csv
+!/E0_setup/results/source_results.csv
+
+!/E1_gap_atlas/
+/E1_gap_atlas/*
+!/E1_gap_atlas/README.md
+
+!/E2_estimators/
+!/E3_signal_audit/
+!/E4_missing_attributes/
+!/E5_shortcut_probes/
+!/E6_stretch_race/
+/E2_estimators/*
+/E3_signal_audit/*
+/E4_missing_attributes/*
+/E5_shortcut_probes/*
+/E6_stretch_race/*
+!/E2_estimators/README.md
+!/E3_signal_audit/README.md
+!/E4_missing_attributes/README.md
+!/E5_shortcut_probes/README.md
+!/E6_stretch_race/README.md

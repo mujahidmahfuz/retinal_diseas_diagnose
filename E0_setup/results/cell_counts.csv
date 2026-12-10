@@ -1,0 +1,89 @@
+age_cuts_from,domain,subset,task,group,value,pos_images,neg_images,pos_patients,neg_patients,passes
+canon,canon,test,T1_referable_dr,sex,female,33,628,21,327,False
+canon,canon,test,T1_referable_dr,sex,male,49,345,31,189,False
+canon,canon,test,T1_referable_dr,quality,Adequate,78,889,51,494,True
+canon,canon,test,T1_referable_dr,quality,Inadequate,4,84,3,68,False
+canon,canon,test,T1_referable_dr,age,53 to under 68,39,315,22,162,False
+canon,canon,test,T1_referable_dr,age,68 and over,25,307,18,168,False
+canon,canon,test,T1_referable_dr,age,under 53,18,334,12,176,False
+canon,canon,test,T3_age60,sex,female,342,307,177,159,True
+canon,canon,test,T3_age60,sex,male,202,187,111,99,True
+canon,canon,test,T3_age60,quality,Adequate,494,464,277,251,True
+canon,canon,test,T3_age60,quality,Inadequate,50,30,41,24,False
+canon,canon,all,T1_referable_dr,sex,female,294,6416,182,3357,True
+canon,canon,all,T1_referable_dr,sex,male,301,3580,179,1901,True
+canon,canon,all,T1_referable_dr,quality,Adequate,569,9092,350,4990,True
+canon,canon,all,T1_referable_dr,quality,Inadequate,26,904,22,714,False
+canon,canon,all,T1_referable_dr,age,53 to under 68,239,3096,139,1622,True
+canon,canon,all,T1_referable_dr,age,68 and over,236,3327,148,1778,True
+canon,canon,all,T1_referable_dr,age,under 53,111,3301,68,1712,True
+canon,canon,all,T3_age60,sex,female,3609,2917,1889,1508,True
+canon,canon,all,T3_age60,sex,male,1926,1858,1028,971,True
+canon,canon,all,T3_age60,quality,Adequate,5008,4424,2759,2386,True
+canon,canon,all,T3_age60,quality,Inadequate,527,351,418,280,True
+canon,nikon,test,T1_referable_dr,sex,female,12,313,8,165,False
+canon,nikon,test,T1_referable_dr,sex,male,14,225,10,124,False
+canon,nikon,test,T1_referable_dr,quality,Adequate,24,436,17,270,False
+canon,nikon,test,T1_referable_dr,quality,Inadequate,2,102,2,91,False
+canon,nikon,test,T1_referable_dr,age,53 to under 68,3,20,2,10,False
+canon,nikon,test,T1_referable_dr,age,68 and over,0,10,0,5,False
+canon,nikon,test,T1_referable_dr,age,under 53,3,28,2,16,False
+canon,nikon,test,T3_age60,sex,female,5,31,3,17,False
+canon,nikon,test,T3_age60,sex,male,11,17,6,9,False
+canon,nikon,test,T3_age60,quality,Adequate,12,45,8,25,False
+canon,nikon,test,T3_age60,quality,Inadequate,4,3,4,3,False
+canon,nikon,all,T1_referable_dr,sex,female,123,3219,75,1699,True
+canon,nikon,all,T1_referable_dr,sex,male,207,2126,120,1151,True
+canon,nikon,all,T1_referable_dr,quality,Adequate,272,4347,177,2651,True
+canon,nikon,all,T1_referable_dr,quality,Inadequate,58,998,54,873,True
+canon,nikon,all,T1_referable_dr,age,53 to under 68,27,203,16,107,False
+canon,nikon,all,T1_referable_dr,age,68 and over,6,78,4,44,False
+canon,nikon,all,T1_referable_dr,age,under 53,13,183,7,97,False
+canon,nikon,all,T3_age60,sex,female,107,180,58,94,True
+canon,nikon,all,T3_age60,sex,male,97,126,54,66,True
+canon,nikon,all,T3_age60,quality,Adequate,165,260,100,154,True
+canon,nikon,all,T3_age60,quality,Inadequate,39,46,30,42,False
+nikon,canon,test,T1_referable_dr,sex,female,33,628,21,327,False
+nikon,canon,test,T1_referable_dr,sex,male,49,345,31,189,False
+nikon,canon,test,T1_referable_dr,quality,Adequate,78,889,51,494,True
+nikon,canon,test,T1_referable_dr,quality,Inadequate,4,84,3,68,False
+nikon,canon,test,T1_referable_dr,age,52 to under 63,25,209,14,106,False
+nikon,canon,test,T1_referable_dr,age,63 and over,42,429,28,232,False
+nikon,canon,test,T1_referable_dr,age,under 52,15,318,10,167,False
+nikon,canon,test,T3_age60,sex,female,342,307,177,159,True
+nikon,canon,test,T3_age60,sex,male,202,187,111,99,True
+nikon,canon,test,T3_age60,quality,Adequate,494,464,277,251,True
+nikon,canon,test,T3_age60,quality,Inadequate,50,30,41,24,False
+nikon,canon,all,T1_referable_dr,sex,female,294,6416,182,3357,True
+nikon,canon,all,T1_referable_dr,sex,male,301,3580,179,1901,True
+nikon,canon,all,T1_referable_dr,quality,Adequate,569,9092,350,4990,True
+nikon,canon,all,T1_referable_dr,quality,Inadequate,26,904,22,714,False
+nikon,canon,all,T1_referable_dr,age,52 to under 63,155,2067,89,1078,True
+nikon,canon,all,T1_referable_dr,age,63 and over,328,4502,203,2395,True
+nikon,canon,all,T1_referable_dr,age,under 52,103,3155,63,1636,True
+nikon,canon,all,T3_age60,sex,female,3609,2917,1889,1508,True
+nikon,canon,all,T3_age60,sex,male,1926,1858,1028,971,True
+nikon,canon,all,T3_age60,quality,Adequate,5008,4424,2759,2386,True
+nikon,canon,all,T3_age60,quality,Inadequate,527,351,418,280,True
+nikon,nikon,test,T1_referable_dr,sex,female,12,313,8,165,False
+nikon,nikon,test,T1_referable_dr,sex,male,14,225,10,124,False
+nikon,nikon,test,T1_referable_dr,quality,Adequate,24,436,17,270,False
+nikon,nikon,test,T1_referable_dr,quality,Inadequate,2,102,2,91,False
+nikon,nikon,test,T1_referable_dr,age,52 to under 63,2,20,1,10,False
+nikon,nikon,test,T1_referable_dr,age,63 and over,2,12,1,6,False
+nikon,nikon,test,T1_referable_dr,age,under 52,2,26,1,15,False
+nikon,nikon,test,T3_age60,sex,female,5,31,3,17,False
+nikon,nikon,test,T3_age60,sex,male,11,17,6,9,False
+nikon,nikon,test,T3_age60,quality,Adequate,12,45,8,25,False
+nikon,nikon,test,T3_age60,quality,Inadequate,4,3,4,3,False
+nikon,nikon,all,T1_referable_dr,sex,female,123,3219,75,1699,True
+nikon,nikon,all,T1_referable_dr,sex,male,207,2126,120,1151,True
+nikon,nikon,all,T1_referable_dr,quality,Adequate,272,4347,177,2651,True
+nikon,nikon,all,T1_referable_dr,quality,Inadequate,58,998,54,873,True
+nikon,nikon,all,T1_referable_dr,age,52 to under 63,14,156,9,82,False
+nikon,nikon,all,T1_referable_dr,age,63 and over,20,134,11,74,False
+nikon,nikon,all,T1_referable_dr,age,under 52,12,174,6,92,False
+nikon,nikon,all,T3_age60,sex,female,107,180,58,94,True
+nikon,nikon,all,T3_age60,sex,male,97,126,54,66,True
+nikon,nikon,all,T3_age60,quality,Adequate,165,260,100,154,True
+nikon,nikon,all,T3_age60,quality,Inadequate,39,46,30,42,False

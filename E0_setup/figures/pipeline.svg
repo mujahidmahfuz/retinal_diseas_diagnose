@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="Arial, Helvetica, sans-serif">
+
+<rect width="1000" height="640" fill="#fff"/>
+<text x="500" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">Audit Before Labels: the pipeline</text>
+
+<text x="30" y="68" font-size="14" font-weight="bold" fill="#1b6e3c">E0 SETUP (done for BRSET)  —  build a model on the source camera</text>
+<g font-size="13" text-anchor="middle" fill="#222">
+<rect x="30" y="85" width="140" height="80" rx="8" fill="#e8f4ea" stroke="#1b6e3c"/><text x="100" y="115" font-weight="bold">Source images</text><text x="100" y="135">one camera</text><text x="100" y="152">(Canon or Nikon)</text>
+<rect x="215" y="85" width="150" height="80" rx="8" fill="#e8f4ea" stroke="#1b6e3c"/><text x="290" y="110" font-weight="bold">Frozen encoder</text><text x="290" y="130">RETFound-MEH</text><text x="290" y="146">RETFound-Green</text><text x="290" y="162">DINOv2</text>
+<rect x="410" y="85" width="130" height="80" rx="8" fill="#e8f4ea" stroke="#1b6e3c"/><text x="475" y="115" font-weight="bold">Features</text><text x="475" y="135">a list of numbers</text><text x="475" y="152">per image</text>
+<rect x="585" y="85" width="170" height="80" rx="8" fill="#e8f4ea" stroke="#1b6e3c"/><text x="670" y="110" font-weight="bold">50 linear heads</text><text x="670" y="130">one task each:</text><text x="670" y="146">T1 referable DR</text><text x="670" y="162">T3 age ≥ 60</text>
+<rect x="800" y="85" width="170" height="80" rx="8" fill="#e8f4ea" stroke="#1b6e3c"/><text x="885" y="110" font-weight="bold">Fixed threshold</text><text x="885" y="130">catches ≥ 90% of true</text><text x="885" y="146">cases on source</text><text x="885" y="162">validation. Never changed.</text>
+</g>
+
+
+<g font-size="13" text-anchor="middle" fill="#222">
+<rect x="585" y="205" width="385" height="62" rx="8" fill="#fff8e1" stroke="#b58900"/><text x="777" y="230" font-weight="bold">Sanity check on the source test split (this is the table)</text><text x="777" y="250">AUROC 0.87–0.96. Is the model good at home?</text>
+</g>
+
+
+<line x1="30" y1="300" x2="970" y2="300" stroke="#c0392b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="500" y="320" text-anchor="middle" font-size="14" font-weight="bold" fill="#c0392b">LOCK: nothing below is scored until the pre-registration is submitted (OSF)</text>
+
+<text x="30" y="355" font-size="14" font-weight="bold" fill="#2c4a8a">E1–E2  —  move to the other camera (target), no labels needed for the estimate</text>
+<g font-size="13" text-anchor="middle" fill="#222">
+<rect x="30" y="375" width="170" height="80" rx="8" fill="#e8eefb" stroke="#2c4a8a"/><text x="115" y="405" font-weight="bold">Target images</text><text x="115" y="425">the other camera</text><text x="115" y="441">(and mBRSET)</text>
+<rect x="255" y="375" width="200" height="80" rx="8" fill="#e8eefb" stroke="#2c4a8a"/><text x="355" y="405" font-weight="bold">Same encoder, heads,</text><text x="355" y="425" font-weight="bold">threshold</text><text x="355" y="441">scores, split by group</text>
+<rect x="510" y="375" width="210" height="80" rx="8" fill="#eaf5ee" stroke="#1b6e3c" stroke-width="2"/><text x="615" y="400" font-weight="bold">TRUE gap (answer key)</text><text x="615" y="420">uses the target labels:</text><text x="615" y="436">sensitivity of group A − B</text>
+<rect x="510" y="480" width="210" height="80" rx="8" fill="#e8eefb" stroke="#2c4a8a"/><text x="615" y="505" font-weight="bold">ESTIMATED gap</text><text x="615" y="525">M0 carry-over, M1 CM-ATC,</text><text x="615" y="541">M2 CM-DoC, M3 re-weight, M4 signals</text><text x="615" y="557" font-style="italic">no target labels used</text>
+<rect x="775" y="425" width="195" height="90" rx="8" fill="#fff0ee" stroke="#c0392b" stroke-width="2"/><text x="872" y="452" font-weight="bold">Gap error</text><text x="872" y="472">|estimated − true|</text><text x="872" y="490">Do estimators beat</text><text x="872" y="506">carry-over (M0)?</text>
+</g>
+
+
+<g font-size="12" fill="#444"><text x="30" y="600">Gate G0: hypertension text parser agrees with hand labels (passed, 99.5%).   G1: a group is reported only with ≥ 50 positives and ≥ 50 negatives.</text>
+<text x="30" y="620">Gate G2: at least one true gap ≥ 0.05, otherwise there is nothing to estimate.   A failed hypothesis is still a result.</text></g>
+<line x1="170" y1="125" x2="213" y2="125" stroke="#444" stroke-width="2"/><polygon points="213.0,125.0 202.0,120.0 202.0,130.0" fill="#444"/><line x1="365" y1="125" x2="408" y2="125" stroke="#444" stroke-width="2"/><polygon points="408.0,125.0 397.0,120.0 397.0,130.0" fill="#444"/><line x1="540" y1="125" x2="583" y2="125" stroke="#444" stroke-width="2"/><polygon points="583.0,125.0 572.0,120.0 572.0,130.0" fill="#444"/><line x1="755" y1="125" x2="798" y2="125" stroke="#444" stroke-width="2"/><polygon points="798.0,125.0 787.0,120.0 787.0,130.0" fill="#444"/><line x1="885" y1="165" x2="885" y2="203" stroke="#444" stroke-width="2"/><polygon points="885.0,203.0 890.0,192.0 880.0,192.0" fill="#444"/><line x1="200" y1="415" x2="253" y2="415" stroke="#444" stroke-width="2"/><polygon points="253.0,415.0 242.0,410.0 242.0,420.0" fill="#444"/><line x1="455" y1="415" x2="508" y2="415" stroke="#444" stroke-width="2"/><polygon points="508.0,415.0 497.0,410.0 497.0,420.0" fill="#444"/><line x1="355" y1="455" x2="355" y2="520" stroke="#444" stroke-width="2"/><line x1="355" y1="520" x2="508" y2="520" stroke="#444" stroke-width="2"/><polygon points="508.0,520.0 497.0,515.0 497.0,525.0" fill="#444"/><line x1="720" y1="415" x2="773" y2="450" stroke="#444" stroke-width="2"/><polygon points="773.0,450.0 766.6,439.8 761.1,448.1" fill="#444"/><line x1="720" y1="520" x2="773" y2="490" stroke="#444" stroke-width="2"/><polygon points="773.0,490.0 761.0,491.1 765.9,499.8" fill="#444"/></svg>
